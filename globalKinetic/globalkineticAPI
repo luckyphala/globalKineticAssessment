@@ -1,0 +1,812 @@
+{
+  "info": {
+    "name": "globalkineticAPI",
+    "description": "",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "AddItemsToPlayList",
+      "event": [],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer 1POdFZRZbvb...qqillRxMr2z",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "disabled": false,
+            "type": "default"
+          }
+        ],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "https://api.spotify.com/v1/playlists/3cEYpjA9oz9GiPac4AsH4n/tracks",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "playlists",
+            "3cEYpjA9oz9GiPac4AsH4n",
+            "tracks"
+          ],
+          "query": [],
+          "variable": []
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"uris\": [\n    \"spotify%3Atrack%3A4iV5W9uYEdYUVa79Axb7Rh,spotify%3Atrack%3A1301WleyT98MSxVHPZCA6M\"\n  ],\n  \"position\": 0\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GetArtist",
+      "event": [],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer 1POdFZRZbvb...qqillRxMr2z",
+            "disabled": false,
+            "type": "default"
+          }
+        ],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "https://api.spotify.com/v1/artists/0TnOYISbd1XYRBk9myaseg",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "artists",
+            "0TnOYISbd1XYRBk9myaseg"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GetAlbum",
+      "event": [],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer 1POdFZRZbvb...qqillRxMr2z",
+            "disabled": false,
+            "type": "default"
+          }
+        ],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "https://api.spotify.com/v1/albums/4aawyAB9vmqN3uQ7FjRGTy",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "albums",
+            "4aawyAB9vmqN3uQ7FjRGTy"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GetShow",
+      "event": [],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer 1POdFZRZbvb...qqillRxMr2z",
+            "disabled": false,
+            "type": "default"
+          }
+        ],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "https://api.spotify.com/v1/shows/38bS44xjbVVZ3No3ByF1dJ",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "shows",
+            "38bS44xjbVVZ3No3ByF1dJ"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "SearchForItem",
+      "event": [],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer 1POdFZRZbvb...qqillRxMr2z",
+            "disabled": false,
+            "type": "default"
+          }
+        ],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "https://api.spotify.com/v1/search?q=remaster%2520track%3ADoxy%2520artist%3AMiles%2520Davis&type=album",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "remaster%2520track%3ADoxy%2520artist%3AMiles%2520Davis"
+            },
+            {
+              "key": "type",
+              "value": "album"
+            }
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "ResumePlayback",
+      "event": [],
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer 1POdFZRZbvb...qqillRxMr2z",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "disabled": false,
+            "type": "default"
+          }
+        ],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "https://api.spotify.com/v1/me/player/play",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "me",
+            "player",
+            "play"
+          ],
+          "query": [],
+          "variable": []
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"context_uri\": \"spotify:album:5ht7ItJgpBH7W6vJ5BqpPr\",\n  \"offset\": {\n    \"position\": 5\n  },\n  \"position_ms\": 0\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "SeekToPosition",
+      "event": [],
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer 1POdFZRZbvb...qqillRxMr2z",
+            "disabled": false,
+            "type": "default"
+          }
+        ],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "https://api.spotify.com/v1/me/player/seek?position_ms=25000",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "me",
+            "player",
+            "seek"
+          ],
+          "query": [
+            {
+              "key": "position_ms",
+              "value": "25000"
+            }
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GetUserQueue",
+      "event": [],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer 1POdFZRZbvb...qqillRxMr2z",
+            "disabled": false,
+            "type": "default"
+          }
+        ],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "https://api.spotify.com/v1/me/player/queue",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "me",
+            "player",
+            "queue"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GetUserPlayList",
+      "event": [],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer 1POdFZRZbvb...qqillRxMr2z",
+            "disabled": false,
+            "type": "default"
+          }
+        ],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "https://api.spotify.com/v1/me/playlists",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "me",
+            "playlists"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "CreatePlayList",
+      "event": [],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer 1POdFZRZbvb...qqillRxMr2z",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "disabled": false,
+            "type": "default"
+          }
+        ],
+        "auth": {
+          "type": "bearer",
+          "bearer": {
+            "key": "token",
+            "value": "BQDuM07RliE9qa_9j7AKnK4caK3msmmVU8cQuYhOqcpCQ_V5okcFuwGAwxwPllRFp5dpNaUZj4qfCVbcYpKFLdMT8NJodqAYndGidS9jifT_I8FlM0_UTJdh24_oMPoDouUfSskcvPB2mSeRzGG2SQLylqKzyGK3PfInAGAqJKWNPhZl4pY3gqto4C4ISN6cPqL8uDEr9dwOqlz1mpZZM9TNKGGnajt9mZ7IwvEUKAmXvFOPcsfv50Shs-U4cF16zifu_Me3dK4wPmnu_MFYNqfKMM4AeGVeOsc6PIwu85nPWj2WA_u-o1AV3_QaU_C0",
+            "type": "string"
+          }
+        },
+        "description": "",
+        "url": {
+          "raw": "https://api.spotify.com/v1/users/smedjan/playlists",
+          "protocol": "https",
+          "host": [
+            "api",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "users",
+            "smedjan",
+            "playlists"
+          ],
+          "query": [],
+          "variable": []
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"New Playlist\",\n  \"description\": \"New playlist description\",\n  \"public\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Authorize",
+      "event": [],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "Accept-Language",
+            "value": "en-US,en;q=0.9",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "Connection",
+            "value": "keep-alive",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "Cookie",
+            "value": "dslang=US-EN; site=USA; geo=ZA; DES6d9c5067cb213205a6395161b891af65d=HSARMTKNSRVXWFlaeKZ9t1n14ECeuUjDTXOMJt5Nz//wUYgHFhAHMCvtxPlrM54VDE5vNhlqueA+BQAY+qJ/S6AwoLyxxcqZO6Z++Vgzi1gUAxCmHNVtCYKBjyqBPUlzvUr2ma2bwOa3OoQAp0RdCU5YhHUruw5Fpdo1tJAF73/EPM7pgKQz9F/bPKm3SjwwwKeEYoCIRgdU3w==SRVX",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "DNT",
+            "value": "1",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "Origin",
+            "value": "https://appleid.apple.com",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "Referer",
+            "value": "https://appleid.apple.com/auth/authorize?response_type=code&response_mode=form_post&client_id=com.spotify.accounts&state=AQDZ%2FEudJvl8OLfs3xHBfUNcydHhiKgY9x3Vda4p8ie0vEUaXqpCUNSKbhSBpTVRITUJKkPzOI%2FgGaiRMHhXe99ovpyKtKzD%2FRH69YszEvfFoNZDToRhn630BLVJgdfxIIuhdg97OgT28UcLly%2BTRMG4fWMQPCjtgJZzMvJgHkr3wd7x0IpaviuhbE0fTLly%2BVfB7AUzMQV8Nx7CSdU%2FfNXxGICEUGT%2B8pQlju252LYstOYEbEv705ImI4aZtDRk4N2Hf0K7IfjZKnbMZZNg%2FlnZzUIbJXH3LcmLvXOFblUYtDiJx7ANGzgrSQs7dAvsv%2BiiuRmvxko1gtJzASil012rcYEuiUDkwnJ7H8dYcO91jLQAtvHG0IRjZBN2H0JsztIsw2hSmUIP0tj1tc3pBSZ5zddq0JTD3lPVebxtxCVrpRpyOCc8wFHZIZMtoz7ukp3e4L7avKPLcL5lzvB2Iv36H8FgPS75dhD9pVgubcV3n1yBgiDq6Zmm2n06gh9lYq2RyLfLg5kiGVbpN8hgnI2%2FOaluzrwYpEiDPHdGkfFYT5KMmZFJ3g9P9nB19YqsnIWvmtdKtKGmDjASDOHAZJyf0JbWia9fch5BD3H0nifak%2BTvXbypXgODfAlFuf9j2qWaJrR1NXTnr60RPfmPkg5Sl5258k4od%2FdykAOFcsfxCRXniLRcy24bmCErI4p57rHlRBG28fb5xMjbuVMEFTar7aSKObUibuYTTPyqBwtZiQulYJMug73ppmjhUItF27hrVR3Vq1qLd0AXEfezuVpcbxSJNClplpE4%2FKbjNPmo5T2IQ1cN1Xn92Lg9Nm0hfL87h3%2FGuizVBFWA6Twet1SQL2CX0KAIEnR5OhoZNpPC8lh5zfJ9z0HnDFiM9rs5JCNbf1GfLGjbt79sHlvcWXAvWZl4sKKb%2BQwQVeAuVois%2BO%2Bv7sjyWSzWE5YNCuuQq8CyT9NT9Ab0eJWX1fVWGt7Da7rc2diKP8dbgHEVckWRZci9E%2FJPw81CjasRmXYsv1%2BPyVC6prrs5NpuDplCjDziUQzqpgyEuJutmkLPAFDd4TCZfPAlGLzKHHsfTY4Mo8bRfcsc5AqYvRloR9E3T%2Bvss1SapRIPm3VmgPsU29WBo8QhtuYbM9Tds6ZkfkzAQJhn599%2FMbaHsV6oGGqrFvwoOJqo6jtci8w5uP6oGP%2FDEZ6lKwrib%2BTLEQfD3OBGEHW8mA4D08rbj8hEjcFwJNjKsN0cnzxLo%2BTZLzmjBmU8zD9QKOp9IZUS4CE5hM9aj6dxSIUH5CEnzRJ948kW9V%2B2a%2FnsrKcFHmqHc1NdwjSjPtOyvLlRTzENsV%2FuMOfdQ%2FuExtAGRRNO3X%2B3vIuE1cnZJjAUe96ixG%2FXXZqY13kX8WYhlng0M4AujmTebe%2BfnHb6VU43vRTI3hDqC5DWXamLiCRLmhw1DUY41nlC3X9J0toTWkyJ%2BVEKxg%3D%3D&scope=name+email&redirect_uri=https%3A%2F%2Faccounts.spotify.com%2Flogin%2Fapple%2Fredirect",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "Sec-Fetch-Dest",
+            "value": "empty",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "Sec-Fetch-Mode",
+            "value": "cors",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "Sec-Fetch-Site",
+            "value": "same-origin",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "User-Agent",
+            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-Auth-Attributes",
+            "value": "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",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-Frame-Id",
+            "value": "oauth-d755f653-40d8-4ccd-ad86-e15ad81d7628",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-I-FD-Client-Info",
+            "value": "{\"U\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\",\"L\":\"en-US\",\"Z\":\"GMT+02:00\",\"V\":\"1.1\",\"F\":\"kla44j1e3NlY5BNlY5BSmHACVZXnNA9QeOP536O8fej29S1.tHoqvp4UdHz13NldjV9dY.KI1_6FxY_FeCiy4IxJAy3.lY5BNleBBNlYCa1nkBMfs.AvL\"}",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-ID-Session-Id",
+            "value": "10BB7262C05ED1CAA64561FBD074E2B9A01B9C3A304296AFC0A27F50B73C79044D39E5C45F60FC2FF14A10D5B8B744FB5BE5B4DEDF45C3201A2DBAAD6E6B8F70227C6E0C07AF36EEC3DA84859189DEC2140866C75CE1A36DA89546E20DF812E48CCC07091B404B7CEC659FE0A7B6193EBFA6307FBC3F7D24",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-OAuth-Client-Id",
+            "value": "com.spotify.accounts",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-OAuth-Client-Type",
+            "value": "thirdPartyAuth",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-OAuth-Consent",
+            "value": "BqYA2fiBPeM8YqGuOyJhb0cMbwAL4bLpkNT0",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-OAuth-Redirect-URI",
+            "value": "https://accounts.spotify.com/login/apple/redirect",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-OAuth-Require-Grant-Code",
+            "value": "true",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-OAuth-Response-Mode",
+            "value": "form_post",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-OAuth-Response-Type",
+            "value": "code",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-OAuth-Scopes",
+            "value": "name email",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-OAuth-State",
+            "value": "AQDZ%2FEudJvl8OLfs3xHBfUNcydHhiKgY9x3Vda4p8ie0vEUaXqpCUNSKbhSBpTVRITUJKkPzOI%2FgGaiRMHhXe99ovpyKtKzD%2FRH69YszEvfFoNZDToRhn630BLVJgdfxIIuhdg97OgT28UcLly%2BTRMG4fWMQPCjtgJZzMvJgHkr3wd7x0IpaviuhbE0fTLly%2BVfB7AUzMQV8Nx7CSdU%2FfNXxGICEUGT%2B8pQlju252LYstOYEbEv705ImI4aZtDRk4N2Hf0K7IfjZKnbMZZNg%2FlnZzUIbJXH3LcmLvXOFblUYtDiJx7ANGzgrSQs7dAvsv%2BiiuRmvxko1gtJzASil012rcYEuiUDkwnJ7H8dYcO91jLQAtvHG0IRjZBN2H0JsztIsw2hSmUIP0tj1tc3pBSZ5zddq0JTD3lPVebxtxCVrpRpyOCc8wFHZIZMtoz7ukp3e4L7avKPLcL5lzvB2Iv36H8FgPS75dhD9pVgubcV3n1yBgiDq6Zmm2n06gh9lYq2RyLfLg5kiGVbpN8hgnI2%2FOaluzrwYpEiDPHdGkfFYT5KMmZFJ3g9P9nB19YqsnIWvmtdKtKGmDjASDOHAZJyf0JbWia9fch5BD3H0nifak%2BTvXbypXgODfAlFuf9j2qWaJrR1NXTnr60RPfmPkg5Sl5258k4od%2FdykAOFcsfxCRXniLRcy24bmCErI4p57rHlRBG28fb5xMjbuVMEFTar7aSKObUibuYTTPyqBwtZiQulYJMug73ppmjhUItF27hrVR3Vq1qLd0AXEfezuVpcbxSJNClplpE4%2FKbjNPmo5T2IQ1cN1Xn92Lg9Nm0hfL87h3%2FGuizVBFWA6Twet1SQL2CX0KAIEnR5OhoZNpPC8lh5zfJ9z0HnDFiM9rs5JCNbf1GfLGjbt79sHlvcWXAvWZl4sKKb%2BQwQVeAuVois%2BO%2Bv7sjyWSzWE5YNCuuQq8CyT9NT9Ab0eJWX1fVWGt7Da7rc2diKP8dbgHEVckWRZci9E%2FJPw81CjasRmXYsv1%2BPyVC6prrs5NpuDplCjDziUQzqpgyEuJutmkLPAFDd4TCZfPAlGLzKHHsfTY4Mo8bRfcsc5AqYvRloR9E3T%2Bvss1SapRIPm3VmgPsU29WBo8QhtuYbM9Tds6ZkfkzAQJhn599%2FMbaHsV6oGGqrFvwoOJqo6jtci8w5uP6oGP%2FDEZ6lKwrib%2BTLEQfD3OBGEHW8mA4D08rbj8hEjcFwJNjKsN0cnzxLo%2BTZLzmjBmU8zD9QKOp9IZUS4CE5hM9aj6dxSIUH5CEnzRJ948kW9V%2B2a%2FnsrKcFHmqHc1NdwjSjPtOyvLlRTzENsV%2FuMOfdQ%2FuExtAGRRNO3X%2B3vIuE1cnZJjAUe96ixG%2FXXZqY13kX8WYhlng0M4AujmTebe%2BfnHb6VU43vRTI3hDqC5DWXamLiCRLmhw1DUY41nlC3X9J0toTWkyJ%2BVEKxg%3D%3D",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-Privacy-Consent",
+            "value": "true",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-Privacy-Consent-Accepted",
+            "value": "true",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Apple-Widget-Key",
+            "value": "92f19b477c5c9be6ab17f3ec2b1b2b7db4d00a9a8c973e3d6c90dac08b91de71",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "X-Requested-With",
+            "value": "XMLHttpRequest",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "scnt",
+            "value": "AAAA-jEwQkI3MjYyQzA1RUQxQ0FBNjQ1NjFGQkQwNzRFMkI5QTAxQjlDM0EzMDQyOTZBRkMwQTI3RjUwQjczQzc5MDQ0RDM5RTVDNDVGNjBGQzJGRjE0QTEwRDVCOEI3NDRGQjVCRTVCNERFREY0NUMzMjAxQTJEQkFBRDZFNkI4RjcwMjI3QzZFMEMwN0FGMzZFRUMzREE4NDg1OTE4OURFQzIxNDA4NjZDNzVDRTFBMzZEQTg5NTQ2RTIwREY4MTJFNDhDQ0MwNzA5MUI0MDRCN0NFQzY1OUZFMEE3QjYxOTNFQkZBNjMwN0ZCQzNGN0QyNHw0AAABmW7YbgnyWAAs9YcO5G-55K6VYv0V5STzx-Z0ZPFRNcODwC0I8q9QTazcpJpfAAvhsuEmsxuAgiN91hHsCBfoKlW2kVAhT_xKCAa_EIIB-iS-pUFzaw",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"140\", \"Not=A?Brand\";v=\"24\", \"Google Chrome\";v=\"140\"",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"macOS\"",
+            "disabled": false,
+            "type": "default"
+          }
+        ],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "https://appleid.apple.com/appleauth/auth/oauth/authorize",
+          "protocol": "https",
+          "host": [
+            "appleid",
+            "apple",
+            "com"
+          ],
+          "path": [
+            "appleauth",
+            "auth",
+            "oauth",
+            "authorize"
+          ],
+          "query": [],
+          "variable": []
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"client\": {\n    \"id\": \"com.spotify.accounts\",\n    \"redirectUri\": \"https://accounts.spotify.com/login/apple/redirect\"\n  },\n  \"scopes\": [],\n  \"state\": \"AQDZ/EudJvl8OLfs3xHBfUNcydHhiKgY9x3Vda4p8ie0vEUaXqpCUNSKbhSBpTVRITUJKkPzOI/gGaiRMHhXe99ovpyKtKzD/RH69YszEvfFoNZDToRhn630BLVJgdfxIIuhdg97OgT28UcLly+TRMG4fWMQPCjtgJZzMvJgHkr3wd7x0IpaviuhbE0fTLly+VfB7AUzMQV8Nx7CSdU/fNXxGICEUGT+8pQlju252LYstOYEbEv705ImI4aZtDRk4N2Hf0K7IfjZKnbMZZNg/lnZzUIbJXH3LcmLvXOFblUYtDiJx7ANGzgrSQs7dAvsv+iiuRmvxko1gtJzASil012rcYEuiUDkwnJ7H8dYcO91jLQAtvHG0IRjZBN2H0JsztIsw2hSmUIP0tj1tc3pBSZ5zddq0JTD3lPVebxtxCVrpRpyOCc8wFHZIZMtoz7ukp3e4L7avKPLcL5lzvB2Iv36H8FgPS75dhD9pVgubcV3n1yBgiDq6Zmm2n06gh9lYq2RyLfLg5kiGVbpN8hgnI2/OaluzrwYpEiDPHdGkfFYT5KMmZFJ3g9P9nB19YqsnIWvmtdKtKGmDjASDOHAZJyf0JbWia9fch5BD3H0nifak+TvXbypXgODfAlFuf9j2qWaJrR1NXTnr60RPfmPkg5Sl5258k4od/dykAOFcsfxCRXniLRcy24bmCErI4p57rHlRBG28fb5xMjbuVMEFTar7aSKObUibuYTTPyqBwtZiQulYJMug73ppmjhUItF27hrVR3Vq1qLd0AXEfezuVpcbxSJNClplpE4/KbjNPmo5T2IQ1cN1Xn92Lg9Nm0hfL87h3/GuizVBFWA6Twet1SQL2CX0KAIEnR5OhoZNpPC8lh5zfJ9z0HnDFiM9rs5JCNbf1GfLGjbt79sHlvcWXAvWZl4sKKb+QwQVeAuVois+O+v7sjyWSzWE5YNCuuQq8CyT9NT9Ab0eJWX1fVWGt7Da7rc2diKP8dbgHEVckWRZci9E/JPw81CjasRmXYsv1+PyVC6prrs5NpuDplCjDziUQzqpgyEuJutmkLPAFDd4TCZfPAlGLzKHHsfTY4Mo8bRfcsc5AqYvRloR9E3T+vss1SapRIPm3VmgPsU29WBo8QhtuYbM9Tds6ZkfkzAQJhn599/MbaHsV6oGGqrFvwoOJqo6jtci8w5uP6oGP/DEZ6lKwrib+TLEQfD3OBGEHW8mA4D08rbj8hEjcFwJNjKsN0cnzxLo+TZLzmjBmU8zD9QKOp9IZUS4CE5hM9aj6dxSIUH5CEnzRJ948kW9V+2a/nsrKcFHmqHc1NdwjSjPtOyvLlRTzENsV/uMOfdQ/uExtAGRRNO3X+3vIuE1cnZJjAUe96ixG/XXZqY13kX8WYhlng0M4AujmTebe+fnHb6VU43vRTI3hDqC5DWXamLiCRLmhw1DUY41nlC3X9J0toTWkyJ+VEKxg==\",\n  \"anonymousEmail\": false,\n  \"responseMode\": \"form_post\",\n  \"responseType\": \"code\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Token",
+      "event": [],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "content-type",
+            "value": "application/x-www-form-urlencoded;charset=UTF-8",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "dnt",
+            "value": "1",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "origin",
+            "value": "https://developer.spotify.com",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "referer",
+            "value": "https://developer.spotify.com/",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"140\", \"Not=A?Brand\";v=\"24\", \"Google Chrome\";v=\"140\"",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"macOS\"",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "same-site",
+            "disabled": false,
+            "type": "default"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+            "disabled": false,
+            "type": "default"
+          }
+        ],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "https://accounts.spotify.com/api/token",
+          "protocol": "https",
+          "host": [
+            "accounts",
+            "spotify",
+            "com"
+          ],
+          "path": [
+            "api",
+            "token"
+          ],
+          "query": [],
+          "variable": []
+        },
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "grant_type",
+              "value": "authorization_code",
+              "disabled": false,
+              "type": "default"
+            },
+            {
+              "key": "client_id",
+              "value": "cfe923b2d660439caf2b557b21f31221",
+              "disabled": false,
+              "type": "default"
+            },
+            {
+              "key": "code",
+              "value": "AQCq9YcFXMOAVLPV-3tksjYcU63EhCMm2V-tXqL_b3ffg_M30rGy9QD6oK8irJXg5ABE5W9rVU5vkO5KioDDlI1EX-zi2BmA2eved56hGZtk4Xt3pvZfgBgjGLNUZykXs88entx6QCgWOFfK-NGMq2-ZtArJozFPrpk0K8vuEKFGQXy6ZaR8Z_X6vpVYKUXDVZarlZ2ULbjfmuMPEQRV7hHsSKBaQZp2AepQRPSXysg9aDiDimq-jEajSbQGEJpTRhmJ4on4SHjFtlmwFZtTSrZ9DMiXda4UbyIAaOcK4Ef0ynaQjlpgOX3RAleUTrkFZILSMnS3WUHyxTHyd-qKsAqHlD0D59GQ6IxCv-z9N1unUnumaSW2zN-rqO3dif3jYxvpuQ_xW0ePpVT7CkU3ildY1tGMe9wFWcO5wXKTYs7_7er8_5x2YcuCYBpzT7MAbOFVsj4Q1Kkueoij5XpRTkVNWMKs4Gh1ryROs9j2Vy84cYyCebsBX1i2UQBezsoC9nrXAHD0Q8pt2Li0SXB0Y3FVu2DRfrLhRNbHUUpThHykBX_GYHKeL63Hz-RdRogzLQWEUmdyKv_nxgCDdxfyKKrZFq1nCBoSG8kj_-W2zOobL7KDwkq8ExMaoPitFKRQbFopg0J95CTaAIgUJhUqp_RXBTq1LRsY7JGMomZEOTKtyM9hEO1Xi_1HoZT6KDRTs0uChwIldUOV19gvCPclGfRRs50ooQfbbUiPRKH13z8YVtPlzS9Yfjsc_d1Xm5ylIagyX0MT060M3PGA_PqghpN3YTfXrBKSNz2NgMYFT1OmgHTdDIZrYww-0YJ25scx-E_7dJxL0nk1mA",
+              "disabled": false,
+              "type": "default"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://developer.spotify.com",
+              "disabled": false,
+              "type": "default"
+            },
+            {
+              "key": "code_verifier",
+              "value": "9s6Mwa2aY9aJo_WwZidD9pQ7e5hNYqwXjARhEG0IS4P_nVjodNPS4Cy9DJAFzro~klu3gu~fEV0~b1l4Sece0UZ7a._HmZ9lvFE2FNE40ZQs6qQpkA8HnQor1OKJf21b",
+              "disabled": false,
+              "type": "default"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "variable": []
+}
